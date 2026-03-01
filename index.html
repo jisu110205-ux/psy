@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>심리테스트</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>심리테스트</h1>
+        <div id="quiz">
+            <p id="question">질문이 여기에 표시됩니다</p>
+            <div id="options"></div>
+            <button id="nextBtn">다음</button>
+        </div>
+        <div id="result" class="hidden">
+            <h2>결과</h2>
+            <p id="resultText"></p>
+            <button onclick="restart()">다시하기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
